@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20125: Layered Biosafety Containment, Dual-Use Screening Sensitivity, and Expected Outbreak Loss Thresholds",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20125: Grand Challenge in Biosafety and Biosecurity (Stephen A. Morse, Front. Bioeng. Biotechnol. 2024)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "biosafety",
+    "biosecurity",
+    "public-health",
+    "hlth-20125"
+  ]
+}
