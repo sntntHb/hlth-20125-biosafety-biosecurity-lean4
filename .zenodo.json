@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20125: Layered Biosafety Containment, Dual-Use Screening Sensitivity, and Expected Outbreak Loss Thresholds",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20125: Grand Challenge in Biosafety and Biosecurity (Stephen A. Morse, Front. Bioeng. Biotechnol. 2024)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20125: Layered Biosafety Containment, Dual-Use Screening Sensitivity, and Expected Outbreak Loss Thresholds",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20125</strong> (Stephen A. Morse, <em>Grand challenge in biosafety and biosecurity</em>, <em>Frontiers in Bioengineering and Biotechnology</em>, 2024/2025, DOI: 10.3389/fbioe.2024.1538723), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Layered Biosafety Containment, Dual-Use Screening Sensitivity, and Expected Outbreak Loss Thresholds</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>swiss_cheese_layered_containment_bound</code> shows that for independent miss rates <code>f1, f2 ∈ (0, 1)</code>, joint miss rate <code>f1·f2</code> lies strictly below both <code>f1</code> and <code>f2</code>, with reductions <code>f1(1 − f2)</code> and <code>(1 − f1)f2</code>; (2) <code>screening_sensitivity_dual_use_detection</code> shows that for scale <code>lam &gt; 0</code>, increasing <code>s1</code> to <code>s2</code> (<code>s1 &lt; s2</code>) reduces residual burden <code>lam(1 − s1)</code> by <code>lam(s2 − s1) &gt; 0</code>; (3) <code>biosafety_investment_expected_loss_threshold</code> (biosafety investment expected loss threshold) establishes <code>0 &lt; (p0 − p1) · L − C ↔ C &lt; (p0 − p1) · L</code>; (4) <code>global_lab_network_risk_reduction</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · r1 i) &lt; finSum (fun i =&gt; N i · r0 i)</code>). A concrete exact-rational witness <code>biosafety_biosecurity_witness</code> over <code>RatQ</code> verifies <code>f1 = 1/10, f2 = 1/20</code> satisfying <code>f1·f2 = 1/200 ∧ f1·f2 &lt; f2 ∧ 0 &lt; (1/100 − 1/1000)·1000000 − 2000</code>.</p><p>All proofs are machine-checked in <code>BiosafetyBiosecurityResolution.lean</code> (1,173 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20125-biosafety-biosecurity-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "biosecurity",
     "public-health",
     "hlth-20125"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fbioe.2024.1538723",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
